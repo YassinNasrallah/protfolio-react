@@ -1,3 +1,8 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-export default defineConfig({ base: "./", plugins: [react(), tailwindcss()] });
+import tailwindcss from "@tailwindcss/vite";
+
+export default defineConfig({
+  base: "/protfolio-react/",
+  plugins: [react(), tailwindcss()],
+});
