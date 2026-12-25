@@ -17,7 +17,7 @@ import s1 from "../assets/sql-1.jpg";
 import freecodecamp from "../assets/freecodecamp.png";
 import mysql from "../assets/mysql.jpeg";
 import claudecode from "../assets/claude.jpeg";
-
+import RestApi from "../assets/RestApi.png"
 export const contact = {
   email: "yassinnasrallah427@gmail.com",
   github: "https://github.com/YassinNasrallah",
@@ -65,7 +65,7 @@ export const categories = [
       {
         name: "Bookstore REST API",
         repo: gh("bookstore-rest-api"),
-        images: [],
+        images: RestApi,
         text: "REST API to get, list, create and update books, with pagination and sorting. HTTP Basic authentication, BCrypt-encoded in-memory users, ADMIN and USER roles, and integration tests.",
         tech: ["Java", "Spring Boot", "Spring Security", "Spring Data JDBC", "H2", "JUnit 5", "Maven"]
       }
