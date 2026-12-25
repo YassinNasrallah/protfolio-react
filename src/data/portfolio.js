@@ -65,7 +65,7 @@ export const categories = [
       {
         name: "Bookstore REST API",
         repo: gh("bookstore-rest-api"),
-        images: RestApi,
+        images: [RestApi],
         text: "REST API to get, list, create and update books, with pagination and sorting. HTTP Basic authentication, BCrypt-encoded in-memory users, ADMIN and USER roles, and integration tests.",
         tech: ["Java", "Spring Boot", "Spring Security", "Spring Data JDBC", "H2", "JUnit 5", "Maven"]
       }
