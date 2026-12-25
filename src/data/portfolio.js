@@ -29,7 +29,7 @@ const gh = (repo) => `${contact.github}/${repo}`;
 export const categories = [
   {
     id: "react",
-    title: "JavaScript & React Projects",
+    title: "Front-End Projects",
     note: "Component architecture, reusable UI and REST API integration.",
     projects: [
       {
